@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Happy 21st Birthday 💙</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="st"></div>
+<button id="mu" class="o" onclick="tm()">🎵 Musik: mati</button>
+<main>
+
+<section class="pg on" id="p0">
+<h1>Halo, kamu! 💙</h1>
+<p class="sub">Ada yang spesial di sini. Buka dulu gerbangnya ya 🔐</p>
+<div id="gate" class="card">
+<h2>🔒 Gerbang Rahasia</h2>
+<input id="g1" placeholder="Tanggal jadian kita (contoh: 01-01-2024)" inputmode="numeric">
+<input id="g2" placeholder="Di mana kita jadian? (kode rahasia)">
+<div class="row" style="margin-top:8px"><button onclick="ug()">Buka ✨</button></div>
+<p class="msg" id="gm">Petunjuknya cuma kamu yang ingat 🫧</p>
+</div>
+<div id="open" style="display:none">
+<div class="card"><h2>⏳ Kita sudah bersama selama</h2>
+<div class="t" id="tm"></div></div>
+<div class="card"><h2>💭 Status hari ini</h2>
+<p style="margin:0 0 10px">Hari ini kangen aku ga?</p>
+<div class="row"><button onclick="sk('Aku juga kangeeen banget 🥹💙')">Banget 🥺</button><button onclick="sk('Dikit ya? Yaudah aku kangen lebih banyak biar adil 😤')">Dikit aja</button><button onclick="sk('Oke... aku ngambek 5 menit 🫧 (bohong, tetep sayang)')">Enggak 😝</button></div>
+<p class="msg" id="sm"></p></div>
+<div class="row"><button onclick="go(1)">Lanjut ➜</button></div>
+</div>
+</section>
+
+<section class="pg" id="p1">
+<h1>Zona Main 🎮</h1>
+<p class="sub">Santai aja, ini cuma buat seru-seruan</p>
+<div class="card"><h2>🧠 Seberapa kamu kenal aku?</h2><div id="qz"></div></div>
+<div class="card"><h2>🎡 Spin pas kamu pulang dari Kalimantan</h2>
+<p class="sub" style="margin:0">Cuma ada <b>3 kali putaran</b>, jadi 3 tempat deh pas kamu pulang! 🥳</p>
+<div id="pt">🔻</div><div id="wh"></div>
+<div class="row"><button onclick="sp()" id="sb">Putar! 🌀</button></div>
+<p class="msg" id="sr"></p>
+<p class="msg" id="rem">Sisa putaran: 3</p>
+<div id="fin" style="display:none"></div></div>
+<p class="msg" id="h1">Selesaikan kuis dan putar wheel 3 kali dulu ya 💫</p>
+<div class="row"><button id="n1" style="display:none" onclick="go(2)">Lanjut ➜</button></div>
+</section>
+
+<section class="pg" id="p2">
+<h1>Happy 21st Birthday! 🎂</h1>
+<p class="sub">Pencet lilinnya, lalu make a wish 💫</p>
+<div class="card" style="position:relative;min-height:520px;overflow:hidden">
+<div class="bl" style="left:6%;top:30px;background:#5a9cf0"></div>
+<div class="bl" style="left:20%;top:110px;background:#bfe0ff;animation-delay:.6s"></div>
+<div class="bl" style="right:6%;top:30px;background:#2f5fb3;animation-delay:1s"></div>
+<div class="bl" style="right:20%;top:110px;background:#8ec3ff;animation-delay:1.6s"></div>
+<div class="cake" id="ck">
+<div class="tier c"><button class="cdl" onclick="bw()" aria-label="Tiup lilin"><span class="fl"></span><span class="tip" id="tp">👆 Pencet lilinnya!</span></button></div>
+<div class="tier b"></div>
+<div class="tier a">21</div></div>
+<p class="msg" id="bm" style="font-size:18px">21 tahun, dan kamu makin keren 💙</p>
+</div>
+</section>
+
+<section class="pg" id="p3">
+<h1>Tanggal Spesial 📅</h1>
+<p class="sub">Ada satu tanggal yang bikin dunia lebih indah 💙</p>
+<div class="card"><h2 id="cm" style="text-align:center"></h2><div id="cal"></div>
+<p class="msg" id="cmsg">Pencet tanggal yang bersinar ✨</p></div>
+<div class="row"><button id="n3" style="display:none" onclick="go(4)">Lanjut ke kejutan terakhir ➜</button></div>
+</section>
+
+<section class="pg" id="p4">
+<h1>Secret Room 🗝️</h1>
+<div class="card" id="sl">
+<div class="lk" id="li">🔒</div>
+<p class="sub">Masukkan tanggal ulang tahun Lala</p>
+<input id="s1" placeholder="DD-MM-YYYY" inputmode="numeric">
+<div class="row" style="margin-top:8px"><button onclick="us()">Buka 🔓</button></div>
+<p class="msg" id="sm2"></p>
+</div>
+<div id="sc" style="display:none"></div>
+</section>
+
+</main>
+<div id="dr"><h2 class="b1">DUARR!! 💥</h2><h2 class="b2">Selamat Ulang Tahun Sayanggg 💙</h2><button onclick="nx()">Lanjut ➜</button></div>
+<div id="dots"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
